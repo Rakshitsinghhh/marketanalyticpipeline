@@ -1,0 +1,44 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.env/
+.env
+
+# Environment Variables
+.env.local
+
+# Database Files
+*.db
+*.sqlite3
+
+# JSON Raw Data
+latest_raw_data.json
+
+# Request Counter
+request_counter.txt
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Build
+dist/
+build/
+*.egg-info/
+
