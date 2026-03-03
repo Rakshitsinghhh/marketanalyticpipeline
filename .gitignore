@@ -10,6 +10,7 @@ venv/
 .env/
 .env
 
+
 # Environment Variables
 .env.local
 
